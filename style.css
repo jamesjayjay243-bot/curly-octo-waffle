@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+h1{
+    color: white;
+    /* background: #ff0000;  */
+    background: red;
+}
+
+p{
+    color: white;
+}
+
+.para1{
+    color: rgb(0, 255, 0);
+    border: 1px solid red;
+
+   /* padding is used to create space inside an element */
+    /* padding-left: 20px; 
+    padding-top: 20px;
+    padding-bottom: 20px;
+     padding-right: 20px; */
+
+     /* padding:20px */
+     /* padding:40px 20px 10px 50px */
+
+     padding: 30px 10px;
+
+     /* margin is used to create outside an element */
+     /* margin-top: 10px
+        margin-left: 10px
+        margin-bottom: 10px
+        margin-right: 10px */
+
+        /* margin: 10px; */
+        /* margin: 30px 50px 20px 50px */
+
+        margin: 50px 20px;
+}
+
+#para1{
+    color: purple;
+    /* CSS BORDER */
+    border-width: 5px;
+    border-style: solid;
+    border-color: black;
+
+    border: 1px solid black;
+    border-radius: 10px;
+
+    border-top: none;
+    border-bottom: none;
+}
+
